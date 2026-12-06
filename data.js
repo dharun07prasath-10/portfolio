@@ -27,7 +27,7 @@ export const projects = [
       'An AI-powered food scanning and nutrition assistant. It recognises food, analyses nutrition (calories, protein, fiber and fat) and gives diet recommendations. Developed with AI-assisted code generation.',
     tags: ['React', 'Vite', 'Python', 'FastAPI', 'AI APIs'],
     live: 'https://dhasa-nutrition-ai.vercel.app/',
-    github: '#',
+    github: 'https://github.com/dharun07prasath-10/dhasa-nutrition-ai.git,
     image: '/screenshots/dhasa.webp', // replace the file in public/screenshots to change it
   },
   {
@@ -45,7 +45,7 @@ export const projects = [
 export const education = {
   degree: 'B.Sc Artificial Intelligence and Machine Learning',
   school: 'Swami Dayananda College of Arts and Science, Manjakudi, Thiruvarur',
-  result: '75% overall until 4th semester',
+  result: '75% overall',
 }
 
 export const certifications = [
@@ -55,13 +55,12 @@ export const certifications = [
 ]
 
 // Based only on the certifications above. Add more here.
-export const softSkills = ['Communication', 'Personal development']
+export const softSkills = ['Communication', 'Personal development','Leadership']
 
 export const contact = {
-  email: 'dharun07prasat@gmail.com',
+  email: 'dharun07prasath@gmail.com',
   phone: '7538813614',
-  linkedin:
-    'https://www.linkedin.com/in/s-dharun-prasath-206425372?utm_source=share_via&utm_content=profile&utm_medium=member_android',
-  github: 'https://github.com/dharun07prasath-10/git', // check this link
-  blogger: 'https://www.blogger.com/u/1/blog/post/edit/review/4112790517473583667/2706190524746148536',
+  linkedin:'www.linkedin.com/in/dharunprasath.s-206425372',
+  github: 'https://github.com/dharun07prasath-10', // check this link
+  blogger: 'https://techwithdharun.blogspot.com/',
 }
