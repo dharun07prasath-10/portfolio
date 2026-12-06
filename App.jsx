@@ -1,7 +1,7 @@
 import { Download, FolderGit2, ExternalLink, Github, Linkedin, Mail, Phone, BookOpen, GraduationCap, Award, Cpu, Image } from 'lucide-react'
-import Navbar from './components/Navbar.jsx'
-import Section from './components/Section.jsx'
-import Typing from './components/Typing.jsx'
+import Navbar from './Navbar.jsx'
+import Section from './/Section.jsx'
+import Typing from './Typing.jsx'
 import { profile, about, skills, projects, education, certifications, softSkills, contact } from './data.js'
 
 const isLink = (u) => u && u !== '#'
