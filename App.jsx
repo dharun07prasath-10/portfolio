@@ -1,6 +1,6 @@
 import { Download, FolderGit2, ExternalLink, Github, Linkedin, Mail, Phone, BookOpen, GraduationCap, Award, Cpu, Image } from 'lucide-react'
 import Navbar from './Navbar.jsx'
-import Section from './/Section.jsx'
+import Section from './Section.jsx'
 import Typing from './Typing.jsx'
 import { profile, about, skills, projects, education, certifications, softSkills, contact } from './data.js'
 
