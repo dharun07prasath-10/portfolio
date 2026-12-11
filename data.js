@@ -5,7 +5,7 @@ export const profile = {
   firstName: 'Dharunprasath.S',
   subtitle: 'Aspiring AI & ML Developer | Python Programmer',
   typing: ['Aspiring AI & ML Developer', 'Python Programmer'],
-  resume: '/resume.pdf', // replace public/resume.pdf with your own file (same name)
+  resume: '/resume.pdf', 
 }
 
 export const about = [
@@ -45,7 +45,7 @@ export const projects = [
 export const education = {
   degree: 'B.Sc Artificial Intelligence and Machine Learning',
   school: 'Swami Dayananda College of Arts and Science, Manjakudi, Thiruvarur',
-  result: '75% overall',
+  result: '74.9% overall',
 }
 
 export const certifications = [
@@ -61,6 +61,6 @@ export const contact = {
   email: 'dharun07prasath@gmail.com',
   phone: '7538813614',
   linkedin:'www.linkedin.com/in/dharunprasath.s-206425372',
-  github: 'https://github.com/dharun07prasath-10', // check this link
+  github:'https://github.com/dharun07prasath-10', // check this link
   blogger: 'https://techwithdharun.blogspot.com/',
 }
