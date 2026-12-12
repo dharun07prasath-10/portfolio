@@ -44,7 +44,6 @@ export default function App() {
           <div className="grid two">
             {projects.map((p) => (
               <article className="card project" key={p.title}>
-                {p.image && <div className="shot"><img src={p.image} alt={`${p.title} screenshot`} loading="lazy" /></div>}
                 <div className="row"><h3>{p.title}</h3><span className="badge">{p.status}</span></div>
                 <p>{p.description}</p>
                 <ul className="tags">{p.tags.map((t) => <li key={t}>{t}</li>)}</ul>
