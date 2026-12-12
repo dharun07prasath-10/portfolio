@@ -60,7 +60,7 @@ export const softSkills = ['Communication', 'Personal development','Leadership']
 export const contact = {
   email: 'dharun07prasath@gmail.com',
   phone: '7538813614',
-  linkedin:'www.linkedin.com/in/dharunprasath.s-206425372',
+  linkedin:'https://www.linkedin.com/in/dharunprasath.s-206425372',
   github:'https://github.com/dharun07prasath-10', // check this link
   blogger: 'https://techwithdharun.blogspot.com/',
 }
