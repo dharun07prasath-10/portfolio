@@ -5,7 +5,7 @@ export const profile = {
   firstName: 'Dharunprasath.S',
   subtitle: 'Aspiring AI & ML Developer | Python Programmer',
   typing: ['Aspiring AI & ML Developer', 'Python Programmer'],
-  resume: '/resume.pdf.pdf', 
+   
 }
 
 export const about = [
