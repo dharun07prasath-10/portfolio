@@ -28,7 +28,6 @@ export const projects = [
     tags: ['React', 'Vite', 'Python', 'FastAPI', 'AI APIs'],
     live: 'https://dhasa-nutrition-ai.vercel.app/',
     github: 'https://github.com/dharun07prasath-10/dhasa-nutrition-ai.git',
-    image: '/screenshots/dhasa.webp', // replace the file in public/screenshots to change it
   },
   {
     title: 'Battle Fitness',
