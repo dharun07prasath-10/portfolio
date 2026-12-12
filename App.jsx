@@ -18,7 +18,6 @@ export default function App() {
             <p className="sub"><Typing words={profile.typing} /></p>
             <div className="actions">
               <a className="btn primary" href="#projects"><FolderGit2 size={18} /> View My Projects</a>
-              <a className="btn ghost" href={profile.resume} download><Download size={18} /> Download Resume</a>
             </div>
           </div>
         </section>
@@ -77,10 +76,7 @@ export default function App() {
           <ul className="tags big">{softSkills.map((s) => <li key={s}>{s}</li>)}</ul>
         </Section>
 
-        <Section id="resume" title="Resume">
-          <p className="prose">Download my latest resume as a PDF.</p>
-          <a className="btn primary" href={profile.resume} download><Download size={18} /> Download Resume</a>
-        </Section>
+        
 
         <Section id="contact" title="Contact">
           <div className="grid">
